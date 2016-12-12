@@ -14,5 +14,12 @@ namespace CronofyCSharpSampleApp.Controllers
 
             return View ();
         }
+
+		public ActionResult EnterpriseConnect()
+		{
+			ViewData["authUrl"] = CronofyHelper.GetEnterpriseConnectAuthUrl();
+
+			return View("EnterpriseConnect");
+		}
     }
 }
